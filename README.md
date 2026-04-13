@@ -15,6 +15,11 @@
 - 文件系统（会话持久化）
 
 ## 运行方式
+
 ```bash
 pip install streamlit openai
 streamlit run 09.完整ai伴侣.py
+
+
+##配置DeepSeek API密钥
+本项目需要DeepSeek API密钥。请将你的密钥设置为环境变量 DEEPSEEK_API_KEY。
